@@ -28,6 +28,7 @@ Design a  white board cleaner which is portable one , that consumes low time in 
 |2.	CLEANING OF THE WHITE BOARD|
 |3.	INDICATION OF THE COMPLETED TASK|
 
+
 ## GLASS BOX REPRESENTATION:
 ![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190917_232428.jpg)
 
@@ -38,7 +39,7 @@ Design a  white board cleaner which is portable one , that consumes low time in 
  |1.CLEANING MATERIAL|	       SPONGE|	       CLOTH|	       SPUR|
 |2. INDICATORS BEEP|      SENSORS|	     DISPLAY|	L.E.D LIGHTS|
  |3.OPERATORS|	   BLUETOOTH|	      APPS|	     REMOTE|
-|4.CLEANING TYPE|	HORIZONTAL|	    VERTICAL|	   CIRCULAR|
+|4.CLEANING TYPE|	HORIZONTAL|	    VERTICAL|	   IN 2D|
 
 
 
