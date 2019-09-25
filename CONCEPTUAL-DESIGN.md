@@ -29,10 +29,9 @@ Design a  white board cleaner which is portable one , that consumes low time in 
 |3.	INDICATION OF THE COMPLETED TASK|
 
 
-## GLASS BOX REPRESENTATION:
+## GLASS BOX REPRESENTATION : 
 
-
-
+![](https://github.com/B-division-2019-2020-odd/Repo-04/commit/d18bdb886c511b4d30b38a8e86d6099e17bc0d34#diff-cde8c60148e5540e35303faecc2a7051)
 
 ## MORPHOLOGICAL CHART :
 
