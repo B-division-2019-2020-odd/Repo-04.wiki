@@ -1,8 +1,17 @@
 # CONCEPT SELECTION
 ## DESIGNS
+### DESIGN 1
 ![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_133606.jpg)
+
+### DESIGN 2
 ![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_154942.jpg)
+
+### DESIGN 3
+![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_160047.jpg)
+
+### DESIGN 4
 ![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_154838.jpg)
+
 ## PRIORTISED OBJECTIVES
 ### 1. USAGE 
 ### 2. MODE OF OPERATION
