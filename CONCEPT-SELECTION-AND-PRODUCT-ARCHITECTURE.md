@@ -7,8 +7,7 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_154942.jpg)
 
 ### DESIGN 3
-![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_160047.jpg)
-
+![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/Photo%20from%20Autolie_Bhaber%F0%9F%98%8E.jpg)
 ### DESIGN 4
 ![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20190928_154838.jpg)
 
