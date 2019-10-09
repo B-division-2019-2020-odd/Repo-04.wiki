@@ -31,7 +31,7 @@ Design a  white board cleaner which is portable one , that consumes low time in 
 
 ## GLASS BOX REPRESENTATION :
  
-![](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-04/master/GB2.png)
+![](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-04/master/GLASS%20B%20(2).png)
 
 ## MORPHOLOGICAL CHART :
 
