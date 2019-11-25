@@ -4,5 +4,5 @@
 DIMENSIONS:2*3 FEET
 MOTOR:30 RPM
 
-### In the present era scope for 
+### In the present era, scope for any project is dependent on its research and development , so we can expect some more prototypes in future which we consume less space and will be more precise one such example if we take in consideration we can think of magnetised robots which will be fixed 
  
