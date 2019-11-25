@@ -4,5 +4,6 @@
 ### DIMENSIONS:2*3 FEET
 ### MOTOR:30 RPM
 
+## SCOPE IN FUTURE
 ### In the present era, scope for any project is dependent on its research and development , so we can expect some more prototypes in future which we consume less space and will be more precise one such example if we take in consideration we can think of magnetised robots which will be fixed which will be having free motion around the board and will definately apply its cleansing action in each and every corner of board and it will also be cost reliable. but at the same time we can't neglect the fast changing mode of learning technology ,in recent advancements we have seen that there is much use of  screens and projectors with that much people are also using digital boards which will provide virtual view of every concepts which white board will fail to provide ,hence the only thing for which it will be used is that it will be cost reliable and its cleansing action will also be helpful for its efficient operation 
  
