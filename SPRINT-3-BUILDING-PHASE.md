@@ -15,6 +15,8 @@ pinMode(7,OUTPUT);
 pinMode(8,OUTPUT);
 Serial.begin(9600);
 }
+## IMAGE
+![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/20191209_111146%20(1).jpg)
 
 void loop() {
   // put your main code here, to run repeatedly:
