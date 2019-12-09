@@ -7,3 +7,17 @@
 When the IR SENSOR detects the white board the motor starts , when the IR SENSOR comes out of the board it stops 
 
 ##  D) PROGRAM 
+void setup() {
+  // put your setup code here, to run once:
+pinMode(10,INPUT);
+//pinMode(12,INPUT);
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+int IR_state1=digitalRead(10);
+//int IR_state2=digitalRead(12);
+Serial.println(IR_state1);
+//Serial.println(IR_state2);
+}
