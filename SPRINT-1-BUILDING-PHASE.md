@@ -13,7 +13,7 @@ pinMode(10,INPUT);
 //pinMode(12,INPUT);
 Serial.begin(9600);
 }
-## IMAGE![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/IMG-20191209-WA0015.jpg)
+
 void loop() {
   // put your main code here, to run repeatedly:
 int IR_state1=digitalRead(10);
@@ -21,3 +21,5 @@ int IR_state1=digitalRead(10);
 Serial.println(IR_state1);
 //Serial.println(IR_state2);
 }
+
+## IMAGE![](https://github.com/B-division-2019-2020-odd/Repo-04/blob/master/IMG-20191209-WA0015.jpg)
